@@ -19,4 +19,3 @@ Language: Turkish (UI) · Phone first, works on desktop.
 ## Known status
 
 - Character balance is still being tuned; more characters are planned.
-- Not yet tested on a real phone.
